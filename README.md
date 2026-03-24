@@ -106,13 +106,13 @@ POST   /tasks
 
 ![Dashboard](/src/assets/dashboard.png)
 
-![Task Form](/src/assets/task-form.png.png)
+![Task Form](/src/assets/task-form.png)
 
-![Task List](/src/assets/task-list.png.png)
+![Task List](/src/assets/task-list.png)
 
-![User Form](/src/assets/user-form.png.png)
+![User Form](/src/assets/user-form.png)
 
-![User List](/src/assets/user-list.png.png)
+![User List](/src/assets/user-list.png)
 
 ---
 
