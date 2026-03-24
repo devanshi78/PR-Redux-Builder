@@ -1,0 +1,82 @@
+{
+  "user": [
+    {
+      "id": "527d",
+      "fname": "Carissa",
+      "lname": "Koch",
+      "email": "admin@gmail.com",
+      "salary": "88",
+      "password": "1234",
+      "department": "Et impedit dolorem ",
+      "address": "Et in voluptas ut vo"
+    },
+    {
+      "id": "61e5",
+      "fname": "Phyllis",
+      "lname": "Clements",
+      "email": "bybadyqu@mailinator.com",
+      "salary": "73",
+      "password": "Pa$$w0rd!",
+      "department": "Est qui cum amet qu",
+      "address": "Aliquid adipisicing "
+    },
+    {
+      "id": "6f8c",
+      "fname": "Jada",
+      "lname": "Hart",
+      "email": "nohavenu@mailinator.com",
+      "salary": "67",
+      "password": "Pa$$w0rd!",
+      "department": "Ipsam delectus aut ",
+      "address": "Modi excepteur non d"
+    },
+    {
+      "id": "81c5",
+      "fname": "Cathleen",
+      "lname": "Nelson",
+      "email": "paqeb@mailinator.com",
+      "salary": "57",
+      "password": "Pa$$w0rd!",
+      "department": "Ad consequatur enim ",
+      "address": "Esse officiis ut ir"
+    }
+  ],
+  "task": [
+    {
+      "id": "9264",
+      "name": "Ginger Scott",
+      "user": "Carissa Koch"
+    },
+    {
+      "id": "4d06",
+      "name": "Nehru Kent",
+      "user": "Carissa Koch"
+    },
+    {
+      "id": "40fe",
+      "user": "Jada Hart",
+      "name": "Igor Smith"
+    },
+    {
+      "id": "3271",
+      "name": "Penelope Quinn",
+      "user": "Carissa Koch"
+    },
+    {
+      "id": "61a9",
+      "name": "Ivana Gill",
+      "user": "Cathleen Nelson"
+    },
+    {
+      "id": "c6e8",
+      "name": "Perry Contreras",
+      "user": "Carissa Koch"
+    },
+    {
+      "id": "0fd0",
+      "name": "Myles Cooke",
+      "user": "Phyllis Clements"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
